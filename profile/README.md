@@ -16,21 +16,6 @@ Wai (وعي - "Awareness") is a health platform providing:
 **Auth**: JWT • bcrypt • Email OTP verification  
 **Validation**: Zod
 
-## Repositories
-
-- [**wai-backend**](https://github.com/Wai-Graduation-project/wai-backend) - API & Admin Dashboard
-
-## Quick Start
-
-```bash
-git clone https://github.com/Wai-Graduation-project/wai-backend.git
-cd wai-backend
-npm install
-cp .env.example .env
-npm run db:migrate
-npm run dev
-```
-
 ## Contributing
 
 Contributions welcome! Open an issue or submit a PR.
